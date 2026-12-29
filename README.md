@@ -1,27 +1,44 @@
-<h1 align="center">Paulo Adriel — Paulocodex</h1>
-<p align="center"><b>Desenvolvedor + produtor audiovisual.</b> Apps e sites completos, do código ao lançamento — no ar em 30 dias.</p>
-<p align="center"><a href="https://paulocodex.com"><b>🌐 paulocodex.com</b></a> &nbsp;·&nbsp; <a href="mailto:contato@paulocodex.com">✉️ contato</a></p>
+<div align="center">
 
----
+# Paulo Adriel, Paulocodex
 
-### 🚀 Produtos & projetos
+**Programas, plugins, aplicativos e sites. Também produzo vídeo.**
 
-| Projeto | O que é | Status | Links |
+[Ver todos os projetos](https://paulocodex.com/projetos) · [paulocodex.com](https://paulocodex.com) · [contato@paulocodex.com](mailto:contato@paulocodex.com)
+
+</div>
+
+### Para quem edita vídeo
+
+| Projeto | O que é | Para que serve | Situação |
 |---|---|---|---|
-| **Prisma** | Gerenciador de mídia pra quem edita | À venda | [apresentação](https://github.com/Paulothedeveloper/prisma-app) · [comprar](https://paulocodex.com/comprar?product=prisma) |
-| **Ludex** | Launcher retro multi-emulador | À venda | [apresentação](https://github.com/Paulothedeveloper/ludex) · [comprar](https://paulocodex.com/comprar?product=ludex) |
-| **Vorath** | RPG de mesa solo narrado por IA | À venda | [apresentação](https://github.com/Paulothedeveloper/Vorath-showcase) · [acessar](https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg) |
-| **Quartzo** | Segundo cérebro em Markdown, local-first | À venda | [apresentação](https://github.com/Paulothedeveloper/quartzo-app) · [comprar](https://paulocodex.com/comprar?product=quartzo) |
-| **Ellae** | App social pra mulheres | No ar | [apresentação](https://github.com/Paulothedeveloper/ellae-app) · [acessar](https://ellae.app) |
-| **BeyBox** | Marketplace + comunidade de beyblades | No ar | [acessar](https://beybox.com.br) |
-| **Torque** | Plataforma da oficina mecânica brasileira | No ar | [apresentação](https://github.com/Paulothedeveloper/torque-app) · [acessar](https://torqueoficina.com.br) |
-| **BLADE** | Cor de cinema + corte, transcrição e legenda no DaVinci | À venda | [apresentação](https://github.com/Paulothedeveloper/blade) · [comprar](https://paulocodex.com/comprar?product=blade) |
-| **Mirage** | Publique em todas as redes de uma vez | À venda | [apresentação](https://github.com/Paulothedeveloper/mirage-app) · [acessar](https://play.google.com/store/apps/details?id=app.ellae.socialmirror) |
-| **Codex Ig** | App desktop de crescimento de Instagram: na sua sessão, local | Grátis | [apresentação](https://github.com/Paulothedeveloper/codex-ig-desktop) · [acessar](https://github.com/Paulothedeveloper/codex-ig-desktop/releases/latest) |
+| [**BLADE**](https://paulocodex.com/blade) | Corte, legenda e cor dentro do DaVinci. | Terminar o vídeo sem trocar de programa. | À venda |
+| [**FORJA**](https://paulocodex.com/forja) | Efeitos, transições e textos para o DaVinci. | Dar acabamento sem montar cada efeito do zero. | À venda |
+| [**MixFlow**](https://paulocodex.com/mixflow) | O áudio da edição dentro do DaVinci. | Deixar a voz clara e o som no ritmo da imagem. | À venda |
+| [**EIXO**](https://paulocodex.com/eixo) | Estabilizador de imagem gratuito. | Salvar a cena que saiu tremida. | Em testes finais |
+| [**PRISMA**](https://paulocodex.com/prisma) | Gerenciador de acervo no computador. | Achar o arquivo certo sem mudar nada de lugar. | À venda, com teste |
 
-> Repositórios de **apresentação** — código-fonte fechado. Nada de dado ou segredo exposto.
+### Para o seu computador
 
-### 🛠️ Stack
-`Tauri` · `Rust` · `React/TS` · `Flutter` · `Svelte` · `Firebase` · `Cloudflare Workers` · `Stripe` · `DaVinci/Motion`
+| Projeto | O que é | Para que serve | Situação |
+|---|---|---|---|
+| [**Quartzo**](https://paulocodex.com/quartzo) | Caderno de notas que liga uma ideia à outra. | Estudar e guardar conhecimento sem depender de um serviço. | Grátis, com versão Pro |
+| [**Ludex**](https://paulocodex.com/ludex) | Estante para a sua coleção de jogos antigos. | Jogar com um clique, sem configurar vários programas. | À venda |
+| [**Vazante**](https://paulocodex.com/vazante) | Limpeza e recuperação de disco. | Liberar espaço sem medo de perder o que importa. | Grátis |
+| [**FrameForge**](https://paulocodex.com/frameforge) | Ajustes do Windows que podem ser desfeitos. | Preparar o computador para editar, transmitir ou jogar. | Código aberto |
+| [**Codex IG**](https://paulocodex.com/codex-ig) | Painel do seu próprio Instagram. | Entender a conta e escrever melhor sem entregar a senha. | Código aberto |
 
-<p align="center"><i>Tem uma ideia? Em 30 dias ela tá no ar.</i> · <a href="https://paulocodex.com">paulocodex.com</a></p>
+### Para o celular
+
+| Projeto | O que é | Para que serve | Situação |
+|---|---|---|---|
+| [**Vorath**](https://paulocodex.com/vorath) | RPG de mesa para jogar sozinho. | Viver uma campanha sem precisar juntar um grupo. | Na Google Play |
+| [**Mirage**](https://paulocodex.com/mirage) | O mesmo vídeo em várias redes. | Publicar uma vez só, sem entregar a senha das redes. | Na Google Play |
+
+### Para o seu negócio
+
+| Projeto | O que é | Para que serve | Situação |
+|---|---|---|---|
+| [**Torque**](https://paulocodex.com/torque) | Plataforma para oficina mecânica. | Cobrar certo e saber se sobrou dinheiro. | No ar |
+
+Quer um site, sistema ou aplicativo sob medida? [Conte sua ideia](https://paulocodex.com/#montar).
