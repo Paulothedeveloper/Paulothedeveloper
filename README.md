@@ -16,7 +16,7 @@
 | [**FORJA**](https://paulocodex.com/forja) | Efeitos, transições e textos para o DaVinci. | Dar acabamento sem montar cada efeito do zero. | Venda em breve |
 | [**MixFlow**](https://paulocodex.com/mixflow) | O áudio da edição dentro do DaVinci. | Deixar a voz clara e o som no ritmo da imagem. | À venda |
 | [**EIXO**](https://paulocodex.com/eixo) | Estabilizador de imagem gratuito. | Salvar a cena que saiu tremida. | Em testes finais |
-| [**PRISMA**](https://paulocodex.com/prisma) | Gerenciador de acervo no computador. | Achar o arquivo certo sem mudar nada de lugar. | À venda, com teste |
+| [**PRISMA**](https://paulocodex.com/prisma) | Gerenciador de acervo no computador. | Achar o arquivo certo sem mudar nada de lugar. | Grátis |
 
 ### Para o seu computador
 
@@ -26,7 +26,6 @@
 | [**Ludex**](https://paulocodex.com/ludex) | Estante para a sua coleção de jogos antigos. | Jogar com um clique, sem configurar vários programas. | À venda |
 | [**Vazante**](https://paulocodex.com/vazante) | Limpeza e recuperação de disco. | Liberar espaço sem medo de perder o que importa. | Grátis |
 | [**FrameForge**](https://paulocodex.com/frameforge) | Ajustes do Windows que podem ser desfeitos. | Preparar o computador para editar, transmitir ou jogar. | Código aberto |
-| [**Codex IG**](https://paulocodex.com/codex-ig) | Painel do seu próprio Instagram. | Entender a conta e escrever melhor sem entregar a senha. | Código aberto |
 
 ### Para o celular
 
@@ -57,7 +56,7 @@ Cada vitrine pública tem o nome `<Nome>-showcase` e o tópico [`showcase`](http
 | **Torque** | Plataforma para oficina mecânica | [Torque-showcase](https://github.com/Paulothedeveloper/Torque-showcase) | [Abrir](https://paulothedeveloper.github.io/Torque-showcase/) | Pago |
 | **Quartzo** | Notas em Markdown, local-first | [Quartzo-showcase](https://github.com/Paulothedeveloper/Quartzo-showcase) | [Abrir](https://paulothedeveloper.github.io/Quartzo-showcase/) | Grátis, com Pro |
 | **Ludex** | Estante para jogos antigos | [Ludex-showcase](https://github.com/Paulothedeveloper/Ludex-showcase) | [Abrir](https://paulothedeveloper.github.io/Ludex-showcase/) | Pago |
-| **PRISMA** | Gerenciador de acervo e áudio + plugin DaVinci | [PRISMA-showcase](https://github.com/Paulothedeveloper/PRISMA-showcase) | [Abrir](https://paulothedeveloper.github.io/PRISMA-showcase/) | Grátis |
+| **PRISMA** | Programa Windows + plugin DaVinci + app Android | [PRISMA-showcase](https://github.com/Paulothedeveloper/PRISMA-showcase) | [Abrir](https://paulothedeveloper.github.io/PRISMA-showcase/) | Grátis |
 | **Vazante** | Limpeza e recuperação de disco (Windows) | [Vazante-showcase](https://github.com/Paulothedeveloper/Vazante-showcase) | [Abrir](https://paulothedeveloper.github.io/Vazante-showcase/) | Grátis |
 | **FrameForge** | Otimizador reversível do Windows | [FrameForge-showcase](https://github.com/Paulothedeveloper/FrameForge-showcase) | [Abrir](https://paulothedeveloper.github.io/FrameForge-showcase/) | Grátis |
 | **PredatorForge** | Controle térmico e luz para notebooks Acer Predator | [PredatorForge-showcase](https://github.com/Paulothedeveloper/PredatorForge-showcase) | [Abrir](https://paulothedeveloper.github.io/PredatorForge-showcase/) | Grátis |
