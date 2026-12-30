@@ -41,4 +41,21 @@
 |---|---|---|---|
 | [**Torque**](https://paulocodex.com/torque) | Plataforma para oficina mecânica. | Cobrar certo e saber se sobrou dinheiro. | No ar |
 
+### Showcases
+
+Cada vitrine pública tem o nome `<Nome>-showcase` e o tópico [`showcase`](https://github.com/search?q=user%3APaulothedeveloper+topic%3Ashowcase&type=repositories).
+
+| Nome | Descrição | Repositório | Página | Grátis/pago |
+|---|---|---|---|---|
+| **MAXCAM** | Câmera profissional manual para Android | [MAXCAM-showcase](https://github.com/Paulothedeveloper/MAXCAM-showcase) | [Abrir](https://paulothedeveloper.github.io/MAXCAM-showcase/) | Grátis, com PRO opcional |
+| **Vorath** | RPG de mesa solo com Mestre de IA (Android) | [Vorath-showcase](https://github.com/Paulothedeveloper/Vorath-showcase) | [Abrir](https://vorath-8199b.web.app) | Grátis na Google Play |
+| **Mirage** | Um vídeo publicado em várias redes | [Mirage-showcase](https://github.com/Paulothedeveloper/Mirage-showcase) | [Abrir](https://paulothedeveloper.github.io/Mirage-showcase/) | Grátis com anúncio / compra única |
+| **Torque** | Plataforma para oficina mecânica | [Torque-showcase](https://github.com/Paulothedeveloper/Torque-showcase) | [Abrir](https://paulothedeveloper.github.io/Torque-showcase/) | Pago |
+| **Quartzo** | Notas em Markdown, local-first | [Quartzo-showcase](https://github.com/Paulothedeveloper/Quartzo-showcase) | [Abrir](https://paulothedeveloper.github.io/Quartzo-showcase/) | Grátis, com Pro |
+| **Ludex** | Estante para jogos antigos | [Ludex-showcase](https://github.com/Paulothedeveloper/Ludex-showcase) | [Abrir](https://paulothedeveloper.github.io/Ludex-showcase/) | Pago |
+| **PRISMA** | Gerenciador de acervo e áudio + plugin DaVinci | [PRISMA-showcase](https://github.com/Paulothedeveloper/PRISMA-showcase) | [Abrir](https://paulothedeveloper.github.io/PRISMA-showcase/) | Grátis |
+| **Vazante** | Limpeza e recuperação de disco (Windows) | [Vazante-showcase](https://github.com/Paulothedeveloper/Vazante-showcase) | [Abrir](https://paulothedeveloper.github.io/Vazante-showcase/) | Grátis |
+| **FrameForge** | Otimizador reversível do Windows | [FrameForge-showcase](https://github.com/Paulothedeveloper/FrameForge-showcase) | [Abrir](https://paulothedeveloper.github.io/FrameForge-showcase/) | Grátis |
+| **PredatorForge** | Controle térmico e luz para notebooks Acer Predator | [PredatorForge-showcase](https://github.com/Paulothedeveloper/PredatorForge-showcase) | [Abrir](https://paulothedeveloper.github.io/PredatorForge-showcase/) | Grátis |
+
 Quer um site, sistema ou aplicativo sob medida? [Conte sua ideia](https://paulocodex.com/#montar).
