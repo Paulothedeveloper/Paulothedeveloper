@@ -13,7 +13,7 @@
 | Projeto | O que é | Para que serve | Situação |
 |---|---|---|---|
 | [**BLADE**](https://paulocodex.com/blade) | Corte, legenda e cor dentro do DaVinci. | Terminar o vídeo sem trocar de programa. | À venda |
-| [**FORJA**](https://paulocodex.com/forja) | Efeitos, transições e textos para o DaVinci. | Dar acabamento sem montar cada efeito do zero. | À venda |
+| [**FORJA**](https://paulocodex.com/forja) | Efeitos, transições e textos para o DaVinci. | Dar acabamento sem montar cada efeito do zero. | Venda em breve |
 | [**MixFlow**](https://paulocodex.com/mixflow) | O áudio da edição dentro do DaVinci. | Deixar a voz clara e o som no ritmo da imagem. | À venda |
 | [**EIXO**](https://paulocodex.com/eixo) | Estabilizador de imagem gratuito. | Salvar a cena que saiu tremida. | Em testes finais |
 | [**PRISMA**](https://paulocodex.com/prisma) | Gerenciador de acervo no computador. | Achar o arquivo certo sem mudar nada de lugar. | À venda, com teste |
@@ -47,6 +47,10 @@ Cada vitrine pública tem o nome `<Nome>-showcase` e o tópico [`showcase`](http
 
 | Nome | Descrição | Repositório | Página | Grátis/pago |
 |---|---|---|---|---|
+| **BLADE** | Corte, legenda e cor no DaVinci Resolve Studio | [BLADE-showcase](https://github.com/Paulothedeveloper/BLADE-showcase) | [Abrir](https://paulothedeveloper.github.io/BLADE-showcase/) | Pago |
+| **MixFlow** | Áudio da edição no DaVinci Resolve Studio | [MixFlow-showcase](https://github.com/Paulothedeveloper/MixFlow-showcase) | [Abrir](https://paulothedeveloper.github.io/MixFlow-showcase/) | Pago |
+| **FORJA** | Efeitos, transições e textos no DaVinci Resolve Studio | [FORJA-showcase](https://github.com/Paulothedeveloper/FORJA-showcase) | [Abrir](https://paulothedeveloper.github.io/FORJA-showcase/) | Pago, venda em breve |
+| **EIXO** | Estabilizador de imagem para o DaVinci Resolve Studio | [EIXO-showcase](https://github.com/Paulothedeveloper/EIXO-showcase) | [Abrir](https://paulothedeveloper.github.io/EIXO-showcase/) | Grátis, em breve |
 | **MAXCAM** | Câmera profissional manual para Android | [MAXCAM-showcase](https://github.com/Paulothedeveloper/MAXCAM-showcase) | [Abrir](https://paulothedeveloper.github.io/MAXCAM-showcase/) | Grátis, com PRO opcional |
 | **Vorath** | RPG de mesa solo com Mestre de IA (Android) | [Vorath-showcase](https://github.com/Paulothedeveloper/Vorath-showcase) | [Abrir](https://vorath-8199b.web.app) | Freemium na Google Play (grátis com anúncios e pacote opcional) |
 | **Mirage** | Um vídeo publicado em várias redes | [Mirage-showcase](https://github.com/Paulothedeveloper/Mirage-showcase) | [Abrir](https://paulothedeveloper.github.io/Mirage-showcase/) | Grátis com anúncio / compra única |
