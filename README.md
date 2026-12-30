@@ -60,5 +60,8 @@ Cada vitrine pública tem o nome `<Nome>-showcase` e o tópico [`showcase`](http
 | **Vazante** | Limpeza e recuperação de disco (Windows) | [Vazante-showcase](https://github.com/Paulothedeveloper/Vazante-showcase) | [Abrir](https://paulothedeveloper.github.io/Vazante-showcase/) | Grátis |
 | **FrameForge** | Otimizador reversível do Windows | [FrameForge-showcase](https://github.com/Paulothedeveloper/FrameForge-showcase) | [Abrir](https://paulothedeveloper.github.io/FrameForge-showcase/) | Grátis |
 | **PredatorForge** | Controle térmico e luz para notebooks Acer Predator | [PredatorForge-showcase](https://github.com/Paulothedeveloper/PredatorForge-showcase) | [Abrir](https://paulothedeveloper.github.io/PredatorForge-showcase/) | Grátis |
+| **Mentors Studio** | Site e portal do cliente de uma produtora de vídeo | [MentorsStudio-showcase](https://github.com/Paulothedeveloper/MentorsStudio-showcase) | [Abrir](https://paulothedeveloper.github.io/MentorsStudio-showcase/) | Trabalho de cliente, no ar |
+| **EC Solimões** | Site do clube de Fut7, com painel para a diretoria | [ECSolimoes-showcase](https://github.com/Paulothedeveloper/ECSolimoes-showcase) | [Abrir](https://paulothedeveloper.github.io/ECSolimoes-showcase/) | Trabalho de cliente, no ar |
+| **Clube Solimões** | Aplicativo de fidelidade de dois postos | [ClubeSolimoes-showcase](https://github.com/Paulothedeveloper/ClubeSolimoes-showcase) | [Abrir](https://paulothedeveloper.github.io/ClubeSolimoes-showcase/) | Trabalho de cliente, em lançamento |
 
 Quer um site, sistema ou aplicativo sob medida? [Conte sua ideia](https://paulocodex.com/#montar).
